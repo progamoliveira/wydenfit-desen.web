@@ -1,0 +1,219 @@
+/* VARIÁVEIS DE CORES */
+:root {
+    --cor-principal: #FF5722; /* Laranja Vibrante / Acento */
+    --cor-secundaria: #333333; /* Cinza Escuro / Texto Principal */
+    --cor-fundo: #1a1a1a; /* Preto Quase Total */
+    --cor-fundo-claro: #2c2c2c; /* Grafite */
+    --cor-texto-claro: #ffffff; /* Branco */
+    --cor-erro: #D32F2F; /* Vermelho Erro */
+}
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Montserrat', sans-serif; 
+    background-color: var(--cor-fundo); 
+    color: var(--cor-texto-claro); 
+    padding: 20px;
+    line-height: 1.6;
+    padding-top: 300px;
+
+    background-image: url('img/academia.jpg'); 
+    background-size: cover; 
+    background-position: center top; 
+    background-attachment: fixed; 
+}
+
+/* HEADER (Título Principal) */
+.header-titulo {
+    font-size: 3em;
+    color: var(--cor-principal); /* O nome da academia em laranja vibrante */
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 3px solid var(--cor-secundaria);
+    padding-bottom: 10px;
+}
+/* Se o seu código usa h1: */
+h1 {
+    color: var(--cor-principal);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2.5em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* FORMULÁRIOS (Login e Cadastro) */
+form {
+    background-color: var(--cor-fundo-claro); /* Fundo grafite */
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 450px;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5); /* Sombra pesada */
+    border-top: 3px solid var(--cor-principal);
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--cor-texto-claro);
+    font-size: 1.1em;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 18px;
+    border-radius: 5px;
+    border: 1px solid var(--cor-secundaria);
+    background-color: var(--cor-fundo); /* Input escuro */
+    color: var(--cor-texto-claro);
+    transition: 0.3s;
+}
+
+form input:focus, form select:focus {
+    border-color: var(--cor-principal); /* Borda laranja no foco */
+    outline: none;
+    box-shadow: 0 0 5px var(--cor-principal);
+}
+
+form button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--cor-principal); /* Botão em laranja */
+    color: var(--cor-texto-claro);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s ease-in-out;
+}
+
+form button:hover {
+    background-color: #E64A19; /* Laranja um pouco mais escuro */
+    transform: translateY(-2px); /* Efeito de elevação */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+/* BOTÕES DE NAVEGAÇÃO E AÇÃO (Links com classe .botao) */
+.botao {
+    padding: 10px 20px;
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
+    transition: 0.3s;
+    text-transform: uppercase;
+    display: inline-block; /* Para o margin-right funcionar */
+}
+
+.botao.sair {
+    background-color: var(--cor-erro); /* Vermelho para 'Sair' */
+}
+
+.botao:hover {
+    opacity: 0.85;
+    background-color: var(--cor-secundaria); /* Escurece no hover */
+}
+
+
+/* TABELAS (Área Administrativa) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--cor-fundo-claro); /* Fundo grafite na tabela */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    margin-bottom: 30px;
+}
+
+th, td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--cor-secundaria); /* Separadores cinzas */
+}
+
+th {
+    background-color: var(--cor-secundaria); 
+    color: var(--cor-principal); /* Cabeçalho em laranja */
+    text-transform: uppercase;
+    font-size: 1.1em;
+}
+
+tr:nth-child(even) {
+    background-color: #242424; /* Linhas zebradas para contraste */
+}
+
+tr:hover {
+    background-color: #3b3b3b; /* Escurece no hover da linha */
+}
+
+/* LINKS DE AÇÃO NA TABELA (Editar | Excluir) */
+a {
+    text-decoration: none;
+    color: var(--cor-principal); 
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--cor-texto-claro);
+}
+/* Estilo específico para Excluir */
+td a:last-child {
+    color: var(--cor-erro);
+}
+
+
+/* MENSAGENS DE ERRO/SUCESSO */
+.erro {
+    color: var(--cor-erro);
+    background-color: rgba(211, 47, 47, 0.1);
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.sucesso {
+    color: #4CAF50;
+    background-color: rgba(76, 175, 80, 0.1);
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    table, form {
+        width: 100%;
+    }
+
+    th, td {
+        font-size: 13px;
+        padding: 10px;
+    }
+    .header-titulo {
+        font-size: 2em;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
